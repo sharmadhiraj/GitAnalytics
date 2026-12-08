@@ -1,0 +1,16 @@
+# GitAnalytics
+
+> Fast git repository analytics CLI: commits per author, lines changed, activity heatmap, streaks, most changed files. Output as text, JSON or CSV.
+
+## When to use
+
+Use it when you need quick statistics about a git repository from the terminal or a script (contributors, activity by
+weekday and hour, hotspot files, JSON for dashboards). Not for code quality metrics, blame-level line ownership or
+hosted repository analytics.
+
+## Docs
+
+- [README](https://github.com/sharmadhiraj/GitAnalytics#readme): install, options and examples
+- [CHANGELOG](https://github.com/sharmadhiraj/GitAnalytics/blob/master/CHANGELOG.md): release notes and migration
+- Command: `gitanalytics [path] [--branch REV] [--since DATE] [--until DATE] [--author PATTERN] [--format text|json|csv]`
+- Requires Python 3.10+, depends on GitPython
