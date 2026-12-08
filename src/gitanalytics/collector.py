@@ -51,7 +51,7 @@ def parse_log(output: str) -> list[Commit]:
             continue
         header, _, body = record.partition("\n")
         sha, name, email, date = header.split(FIELD)
-        commit = Commit(sha, name, email, datetime.fromisoformat(date))
+        commit = Commit(sha, name, email, datetime.fromisoformat(date.replace("Z", "+00:00")))
         for line in body.splitlines():
             parts = line.split("\t")
             if len(parts) == 3:
